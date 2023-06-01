@@ -2,9 +2,9 @@
 
 El Cliente Syslink Srl. nos envio un archivo.apk que es su aplicacion:
 
-1.- Se instalo el apk en un dispositivo movil, se realizo un analisis rapido y nos dimos cuenta de que no teniamos las credenciales para usar el apk.
+## 1.- Se instalo el apk en un dispositivo movil, se realizo un analisis rapido y nos dimos cuenta de que no teniamos las credenciales para usar el apk.
 
-2.- Se realizo una ingenieria inversa al apk y se encontro la ip publica del servidor y sus archivos .php expuestos y sin seguridad alguna.
+## 2.- Se realizo una ingenieria inversa al apk y se encontro la ip publica del servidor y sus archivos .php expuestos y sin seguridad alguna.
 
 Datos encontrados:
 
@@ -32,3 +32,4 @@ Y muchos otros.
 
 
 
+## 3.- 
