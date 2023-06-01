@@ -10,7 +10,8 @@
    - Puerto: `9090`
    - Ruta del servidor: `DHM`
    - Ruta completa al servidor: [DHM](http://181.188.139.50:9090/DHM/)
-   - Archivos .php expuestos: [image](https://github.com/ruddypazd/syslink/assets/7370358/1df5fcb4-fb59-4590-9c88-4196262c6067)
+   - Archivos .php expuestos: 
+![](https://github-production-user-asset-6210df.s3.amazonaws.com/7370358/242468336-1df5fcb4-fb59-4590-9c88-4196262c6067.png)
 
 3. **Vulnerabilidades identificadas**: Entre las vulnerabilidades encontradas, las más relevantes incluyen el uso de una IP estática, la ausencia de encriptación SSL, la falta de tokens de autenticación para las APIs y el uso de códigos de usuario simples.
 
