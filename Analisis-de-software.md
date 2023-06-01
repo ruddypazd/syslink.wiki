@@ -11,11 +11,15 @@
    - Ruta del servidor: `DHM`
    - Ruta completa al servidor: [DHM](http://181.188.139.50:9090/DHM/)
    - Archivos .php expuestos: 
+
 ![](https://github-production-user-asset-6210df.s3.amazonaws.com/7370358/242468336-1df5fcb4-fb59-4590-9c88-4196262c6067.png)
 
 3. **Vulnerabilidades identificadas**: Entre las vulnerabilidades encontradas, las más relevantes incluyen el uso de una IP estática, la ausencia de encriptación SSL, la falta de tokens de autenticación para las APIs y el uso de códigos de usuario simples.
 
----
+- La aplicación usa una dirección IP estática en lugar de un dominio, lo que puede provocar problemas de seguridad y escalabilidad.
+- No se utiliza encriptación SSL para las comunicaciones entre el cliente y el servidor, lo que puede poner en riesgo la información transmitida.
+- Las APIs no están protegidas por tokens o cualquier otra forma de autenticación, permitiendo el acceso no autorizado a la información.
+- Se utilizan códigos de usuario simples, que pueden ser fácilmente comprometidos, en lugar de contraseñas o claves más seguras.
 
 ## Propuesta de Desarrollo de Software enfocada en Visitas y Cobranzas
 
