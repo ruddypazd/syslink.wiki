@@ -23,7 +23,21 @@
 
 ## Propuesta de Desarrollo de Software enfocada en Visitas y Cobranzas
 
-Nuestra propuesta es desarrollar una nueva aplicación utilizando React Native para el frontend, Java para el backend y PostgreSQL para la gestión de la base de datos. También proponemos una mejora significativa de las medidas de seguridad, incluyendo la encriptación SSL, los tokens de autenticación para las APIs, el hash de contraseñas y la implementación de roles de usuario.
+Propuesta de Desarrollo de Software enfocada en Visitas y Cobranzas
+Para abordar las deficiencias identificadas y mejorar la seguridad y funcionalidad, proponemos el desarrollo de una nueva aplicación con enfoque en la gestión de visitas a tiendas y cobranzas:
+
+1. Frontend - React Native:
+Desarrollaremos una aplicación móvil en React Native, permitiendo la creación de una interfaz de usuario intuitiva y amigable tanto para Android como para iOS.
+
+2. Backend - Java:
+Utilizaremos Java para implementar el servidor, garantizando un rendimiento óptimo, seguridad y escalabilidad.
+
+3. Base de Datos - PostgreSQL:
+Implementaremos PostgreSQL para la gestión de datos, asegurando alta integridad y rendimiento.
+
+4. Seguridad Mejorada:
+Implementaremos medidas de seguridad robustas, incluyendo encriptación SSL, tokens de autenticación para las APIs, contraseñas hash y roles de usuario.
+
 
 ### Enfoque en Visitas y Cobranzas con Geolocalización
 
