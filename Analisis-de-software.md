@@ -11,7 +11,9 @@ Se realizo una ingenieria inversa al apk y se encontro la ip publica del servido
 Datos encontrados:
 
 Public Ip: 181.188.139.50
+
 Puerto: 9090
+
 Ruta del server: DHM
 
 Ruta completa al server [DHM](http://181.188.139.50:9090/DHM/)
