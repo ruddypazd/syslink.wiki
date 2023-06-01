@@ -1,55 +1,51 @@
-#Analisis de software 
+# Presentación del Análisis de Software y Propuesta de Desarrollo
 
-El Cliente Syslink Srl. nos envio un archivo.apk que es su aplicacion:
+## Análisis de Software Actual
 
-## Instalacion
-Se instalo el apk en un dispositivo movil, se realizo un analisis rapido y nos dimos cuenta de que no teniamos las credenciales para usar el apk.
+1. **Instalación**: Realizamos una instalación de la aplicación móvil proporcionada en un dispositivo para realizar un análisis preliminar. Nos dimos cuenta de la falta de credenciales necesarias para un uso completo.
 
-## Ingenieria inversa
-Se realizo una ingenieria inversa al apk y se encontro la ip publica del servidor y sus archivos .php expuestos y sin seguridad alguna.
+2. **Ingeniería Inversa**: A través de la ingeniería inversa, identificamos problemas de seguridad importantes, como la exposición de la dirección IP pública del servidor y archivos .php sin seguridad.
 
-Datos encontrados:
+3. **Vulnerabilidades**: Las principales vulnerabilidades detectadas incluyen la falta de encriptación SSL, uso de una IP estática en lugar de un dominio, ausencia de tokens de seguridad para las APIs, y códigos de usuario simples que son altamente vulnerables.
 
-Public Ip: 181.188.139.50
+---
 
-Puerto: 9090
+## Propuesta de Desarrollo de Software
 
-Ruta del server: DHM
+Para abordar las deficiencias identificadas y mejorar la seguridad y funcionalidad, proponemos lo siguiente:
 
-Ruta completa al server [DHM](http://181.188.139.50:9090/DHM/)
+### 1. React Native para el Frontend:
 
-Se encuentran los siguientes archivos .php
+Desarrollaremos una aplicación móvil utilizando React Native, un marco de trabajo de alto rendimiento que permite la creación de aplicaciones nativas para Android e iOS simultáneamente.
 
-![image](https://github.com/ruddypazd/syslink/assets/7370358/1df5fcb4-fb59-4590-9c88-4196262c6067)
+### 2. Java para el Backend:
 
+Utilizaremos Java para implementar el servidor, aprovechando su robustez, seguridad y escalabilidad.
 
-Si quisiera saber los clientes simplemente debe ingresar aca [Clientes](http://181.188.139.50:9090/DHM/conex_c.php)
+### 3. PostgreSQL para la Base de Datos:
 
-Y asi se identificaron diferentes archivos expuestos:
+Implementaremos PostgreSQL para la gestión de datos, debido a su alta integridad de datos y rendimiento excelente.
 
-- Clientes
-- Productos
-- Visitas
-- Horarios
+### 4. Seguridad Mejorada:
 
-Y muchos otros.
+Aseguraremos todas las comunicaciones entre la aplicación y el servidor mediante SSL, utilizaremos tokens de autenticación para las APIs, implementaremos contraseñas hash para proteger las credenciales de los usuarios y desarrollaremos roles y permisos de usuario.
 
-## Vulnerabilidades
+---
 
-- Maneja una ip fija en vez de manejar un dominio.
-- No encripta la informacion son un ssl, todo lo envia por http en vez de https
-- sus apis php no cuentan con un token o alguna llave de seguridad para evitar intrusos.
-- No maneja llaves de usuario, por el contrario utiliza codigos simples como ser V-007 que es muy vulnerable.
+## Enfoque en la Geolocalización en Tiempo Real de los Repartidores
 
+Uno de los aspectos más importantes de nuestra propuesta es la implementación de la geolocalización en tiempo real para los repartidores. Esta funcionalidad ofrecerá varios beneficios:
 
-## Recomendaciones
+1. **Transparencia para los clientes**: Los clientes podrán ver exactamente dónde se encuentra su repartidor en tiempo real, lo que puede aumentar la confianza y satisfacción del cliente.
 
-- Comprar un dominio y direccionar a la ip publica, luego actualiza el apk.
-- Encriptar su servidor con un certificado SSL.
-- Generar tokens de acceso para proteger las APIS.
-- Mejorar el uso de usuarios minimamente por ids.
+2. **Eficiencia operativa**: Los gestores de la empresa podrán monitorizar y gestionar mejor las rutas y tiempos de entrega, mejorando así la eficiencia.
 
-## Propuestas
+3. **Seguridad del Repartidor**: En caso de cualquier incidente, la localización exacta del repartidor será conocida, lo que puede contribuir a su seguridad.
 
-Segun lo analizado hasta el momento, podemos consumir con facilidad las app de sus sistemas que ya tienen publicado, pero no recomendamos su uso ya que son muy inseguras.
+Implementaremos esta funcionalidad utilizando tecnologías modernas y seguras para garantizar un funcionamiento preciso y en tiempo real.
 
+---
+
+## Conclusión
+
+Nuestra propuesta es desarrollar una aplicación segura, escalable y centrada en el cliente. Creemos que la geolocalización en tiempo real de los repartidores será un fuerte diferenciador y aportará un gran valor a la empresa y a sus clientes. Nos comprometemos a colaborar estrechamente con usted en cada paso del proceso para asegurar un resultado exitoso.
