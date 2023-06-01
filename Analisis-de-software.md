@@ -18,3 +18,17 @@ Se encuentran los siguientes archivos .php
 
 ![image](https://github.com/ruddypazd/syslink/assets/7370358/1df5fcb4-fb59-4590-9c88-4196262c6067)
 
+
+Si quisiera saber los clientes simplemente debe ingresar aca [http://181.188.139.50:9090/DHM/conex_c.php](Clientes)
+
+Y asi se identificaron diferentes archivos expuestos:
+
+- Clientes
+- Productos
+- Visitas
+- Horarios
+
+Y muchos otros.
+
+
+
