@@ -54,3 +54,12 @@ Implementaremos medidas de seguridad robustas, incluyendo encriptación SSL, tok
 ## Conclusión
 
 Nuestra propuesta es desarrollar una aplicación segura, escalable y centrada en el usuario, que mejore la gestión de las visitas a tiendas y las cobranzas mediante el uso de geolocalización. Creemos que esta propuesta aportará un gran valor a su empresa y a sus clientes.
+
+
+## Anexos
+
+![WhatsApp Image 2023-06-01 at 12 15 32 AM](https://github.com/ruddypazd/syslink/assets/7370358/266fc35a-ff02-469a-b9dc-86b94c42073f)
+
+
+![WhatsApp Image 2023-06-01 at 12 15 30 AM](https://github.com/ruddypazd/syslink/assets/7370358/10883811-afbe-484a-ae95-2e0d332ea75d)
+
