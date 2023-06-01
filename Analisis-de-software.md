@@ -1,51 +1,37 @@
-# Presentación del Análisis de Software y Propuesta de Desarrollo
+# Presentación del Análisis de Software y Propuesta de Desarrollo enfocada en Visitas y Cobranzas
 
 ## Análisis de Software Actual
 
-1. **Instalación**: Realizamos una instalación de la aplicación móvil proporcionada en un dispositivo para realizar un análisis preliminar. Nos dimos cuenta de la falta de credenciales necesarias para un uso completo.
+1. **Instalación y Acceso**: Tras la instalación de la aplicación móvil en nuestro dispositivo, identificamos la necesidad de credenciales para acceder a todas las funcionalidades de la aplicación.
 
-2. **Ingeniería Inversa**: A través de la ingeniería inversa, identificamos problemas de seguridad importantes, como la exposición de la dirección IP pública del servidor y archivos .php sin seguridad.
+2. **Ingeniería Inversa y Seguridad**: Realizamos un proceso de ingeniería inversa en la aplicación, durante el cual descubrimos varios problemas de seguridad.
 
-3. **Vulnerabilidades**: Las principales vulnerabilidades detectadas incluyen la falta de encriptación SSL, uso de una IP estática en lugar de un dominio, ausencia de tokens de seguridad para las APIs, y códigos de usuario simples que son altamente vulnerables.
+   - Dirección IP pública del servidor: `181.188.139.50`
+   - Puerto: `9090`
+   - Ruta del servidor: `DHM`
+   - Ruta completa al servidor: [DHM](http://181.188.139.50:9090/DHM/)
+   - Archivos .php expuestos: [image](https://github.com/ruddypazd/syslink/assets/7370358/1df5fcb4-fb59-4590-9c88-4196262c6067)
 
----
-
-## Propuesta de Desarrollo de Software
-
-Para abordar las deficiencias identificadas y mejorar la seguridad y funcionalidad, proponemos lo siguiente:
-
-### 1. React Native para el Frontend:
-
-Desarrollaremos una aplicación móvil utilizando React Native, un marco de trabajo de alto rendimiento que permite la creación de aplicaciones nativas para Android e iOS simultáneamente.
-
-### 2. Java para el Backend:
-
-Utilizaremos Java para implementar el servidor, aprovechando su robustez, seguridad y escalabilidad.
-
-### 3. PostgreSQL para la Base de Datos:
-
-Implementaremos PostgreSQL para la gestión de datos, debido a su alta integridad de datos y rendimiento excelente.
-
-### 4. Seguridad Mejorada:
-
-Aseguraremos todas las comunicaciones entre la aplicación y el servidor mediante SSL, utilizaremos tokens de autenticación para las APIs, implementaremos contraseñas hash para proteger las credenciales de los usuarios y desarrollaremos roles y permisos de usuario.
+3. **Vulnerabilidades identificadas**: Entre las vulnerabilidades encontradas, las más relevantes incluyen el uso de una IP estática, la ausencia de encriptación SSL, la falta de tokens de autenticación para las APIs y el uso de códigos de usuario simples.
 
 ---
 
-## Enfoque en la Geolocalización en Tiempo Real de los Repartidores
+## Propuesta de Desarrollo de Software enfocada en Visitas y Cobranzas
 
-Uno de los aspectos más importantes de nuestra propuesta es la implementación de la geolocalización en tiempo real para los repartidores. Esta funcionalidad ofrecerá varios beneficios:
+Nuestra propuesta es desarrollar una nueva aplicación utilizando React Native para el frontend, Java para el backend y PostgreSQL para la gestión de la base de datos. También proponemos una mejora significativa de las medidas de seguridad, incluyendo la encriptación SSL, los tokens de autenticación para las APIs, el hash de contraseñas y la implementación de roles de usuario.
 
-1. **Transparencia para los clientes**: Los clientes podrán ver exactamente dónde se encuentra su repartidor en tiempo real, lo que puede aumentar la confianza y satisfacción del cliente.
+### Enfoque en Visitas y Cobranzas con Geolocalización
 
-2. **Eficiencia operativa**: Los gestores de la empresa podrán monitorizar y gestionar mejor las rutas y tiempos de entrega, mejorando así la eficiencia.
+1. **Visitas a Tiendas**: La aplicación permitirá a los repartidores registrar sus visitas a las tiendas en tiempo real, y los administradores podrán ver un registro completo de todas las visitas.
 
-3. **Seguridad del Repartidor**: En caso de cualquier incidente, la localización exacta del repartidor será conocida, lo que puede contribuir a su seguridad.
+2. **Cobranzas**: Los repartidores podrán registrar las cobranzas realizadas en cada tienda directamente en la aplicación, y esta información estará disponible en tiempo real para los administradores.
 
-Implementaremos esta funcionalidad utilizando tecnologías modernas y seguras para garantizar un funcionamiento preciso y en tiempo real.
+3. **Geolocalización**: Con la ayuda de la geolocalización, los administradores podrán asignar tareas basándose en la ubicación del repartidor, mejorando así la eficiencia operativa.
+
+4. **Transparencia para los Clientes**: Los clientes podrán ver la ubicación de su repartidor en tiempo real, incrementando su confianza y satisfacción.
 
 ---
 
 ## Conclusión
 
-Nuestra propuesta es desarrollar una aplicación segura, escalable y centrada en el cliente. Creemos que la geolocalización en tiempo real de los repartidores será un fuerte diferenciador y aportará un gran valor a la empresa y a sus clientes. Nos comprometemos a colaborar estrechamente con usted en cada paso del proceso para asegurar un resultado exitoso.
+Nuestra propuesta es desarrollar una aplicación segura, escalable y centrada en el usuario, que mejore la gestión de las visitas a tiendas y las cobranzas mediante el uso de geolocalización. Creemos que esta propuesta aportará un gran valor a su empresa y a sus clientes.
