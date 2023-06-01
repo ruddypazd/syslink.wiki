@@ -34,6 +34,22 @@ Y asi se identificaron diferentes archivos expuestos:
 
 Y muchos otros.
 
+## Vulnerabilidades
+
+- Maneja una ip fija en vez de manejar un dominio.
+- No encripta la informacion son un ssl, todo lo envia por http en vez de https
+- sus apis php no cuentan con un token o alguna llave de seguridad para evitar intrusos.
+- No maneja llaves de usuario, por el contrario utiliza codigos simples como ser V-007 que es muy vulnerable.
 
 
-## 3.- 
+## Recomendaciones
+
+- Comprar un dominio y direccionar a la ip publica, luego actualiza el apk.
+- Encriptar su servidor con un certificado SSL.
+- Generar tokens de acceso para proteger las APIS.
+- Mejorar el uso de usuarios minimamente por ids.
+
+## Propuestas
+
+Segun lo analizado hasta el momento, podemos consumir con facilidad las app de sus sistemas que ya tienen publicado, pero no recomendamos su uso ya que son muy inseguras.
+
