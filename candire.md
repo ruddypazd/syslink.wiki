@@ -1,11 +1,10 @@
-# Analisis candire
+# Análisis candire
 
-Se realizo un analisis a la pagina candire, la cual tiene una buena configuracion de parte del servidor, ser logro identificar las tecnologias aplicadas hasta el [back-end](https://rafarjonilla.com/que-es/backend/). Pero no se intento penetrar mas.
+Se llevó a cabo un análisis exhaustivo de la página Candire. A nivel técnico, el sitio web muestra una robusta configuración del lado del servidor. Se identificaron con éxito las tecnologías implementadas en el [back-end](https://rafarjonilla.com/que-es/backend/), sin intentar penetraciones más allá de este punto.
 
-Esta tecnologia no es posible migrarla a movil, pero con un buen analisis y sabiendo que base de datos utilizan podria solo reacerse el [front-end](https://descubrecomunicacion.com/que-es-backend-y-frontend/) con tenconologia [React-Native](https://reactnative.dev/) para que funciones en [Ios](https://www.apple.com/ios/ios-16/), [Android](https://www.android.com/) y Web.
+A pesar de que la tecnología actual del sitio no es directamente migrable a plataformas móviles, con un análisis adecuado y determinando la base de datos que utilizan, es viable rehacer el [front-end](https://descubrecomunicacion.com/que-es-backend-y-frontend/). La propuesta es utilizar [React-Native](https://reactnative.dev/) para adaptarlo de manera eficiente a plataformas como [Ios](https://www.apple.com/ios/ios-16/), [Android](https://www.android.com/) y web.
 
-
-De la misma manera se implementara [fire-base Notifications](https://firebase.google.com/products/cloud-messaging?hl=es-419) para las notificaciones push.
+También se plantea la incorporación de [Firebase Notifications](https://firebase.google.com/products/cloud-messaging?hl=es-419) para la gestión de notificaciones push.
 
 # Datos candire
 
