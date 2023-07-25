@@ -1,17 +1,17 @@
 # Analisis candire
 
 ## Front-end: ✅
-- Jquery. 
-- Bootstrap.
-- Animate.css
-- Ajax.
+- [Jquery](http://181.188.139.50:9090/DHM/). 
+- [Bootstrap](http://181.188.139.50:9090/DHM/).
+- [Animate.css](http://181.188.139.50:9090/DHM/)
+- [Ajax](http://181.188.139.50:9090/DHM/).
 
 ## Back-end: ✅
-- php 
+- php ](http://181.188.139.50:9090/DHM/)
 
 ## Base de datos: ❓
-- ___
+- ___ 
 
 ## Server:❓
-- Ip: 149.56.18.147 
+- Ip: 149.56.18.147 ](http://181.188.139.50:9090/DHM/)
 - So: ___
