@@ -7,6 +7,7 @@ Esta tecnologia no es posible migrarla a movil, pero con un buen analisis y sabi
 
 De la misma manera se implementara [fire-base Notifications](https://firebase.google.com/products/cloud-messaging?hl=es-419) para las notificaciones push.
 
+# Datos candire
 
 ## Front-end: ✅
 - [Jquery](https://jquery.com/). 
