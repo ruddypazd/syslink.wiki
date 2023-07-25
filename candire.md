@@ -1,7 +1,7 @@
 # Analisis candire
 
 ## Front-end: ✅
-- [Jquery](http://181.188.139.50:9090/DHM/). 
+- [Jquery](https://jquery.com/). 
 - [Bootstrap](http://181.188.139.50:9090/DHM/).
 - [Animate.css](http://181.188.139.50:9090/DHM/)
 - [Ajax](http://181.188.139.50:9090/DHM/).
