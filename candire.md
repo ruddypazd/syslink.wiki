@@ -12,6 +12,6 @@
 ## Base de datos: ❓
 - 
 
-##Server:❓
+## Server:❓
    Ip: 149.56.18.147 
    So:
